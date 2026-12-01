@@ -1,0 +1,34 @@
+name: Bug report
+description: Something in RP Chronicler doesn't work or looks wrong.
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: RP Chronicler version
+      description: Shown in Options > About, for example 0.8.2.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen again
+      description: The steps, if you know them. "It happened once" is fine too.
+  - type: textarea
+    id: report
+    attributes:
+      label: Bug report from the game
+      description: Type /rp bug in game, press Copy bug report, then Ctrl+C and paste it here. It holds RP Chronicler's own errors and checks, never your chat.
+      render: text
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots and anything else
+      description: Drag images here. Other addons you use (for example Total RP 3) can help too.
