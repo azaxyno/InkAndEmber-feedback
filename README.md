@@ -5,7 +5,7 @@ This is the place to report bugs and suggest ideas for **RP Chronicler**, a role
 RP Chronicler gives your own AI the context of your WoW roleplay: copy the live scene to get in-character replies, or record an adventure and get it back as a story you read in game.
 
 - Download: [RP Chronicler on CurseForge](https://www.curseforge.com/wow/addons/rpchronicler)
-- This repository holds no addon code. It is only for issues and discussions.
+- This repository holds no addon code. It is for issues and discussions, plus the pictures shown on the CurseForge page (`images/`).
 
 ## Report a bug
 
