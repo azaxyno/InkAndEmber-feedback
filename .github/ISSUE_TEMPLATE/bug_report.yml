@@ -1,12 +1,12 @@
 name: Bug report
-description: Something in RP Chronicler doesn't work or looks wrong.
+description: Something in Ink & Ember doesn't work or looks wrong.
 labels: ["bug"]
 body:
   - type: input
     id: version
     attributes:
-      label: RP Chronicler version
-      description: Shown in Options > About, for example 0.8.2.
+      label: Ink & Ember version
+      description: Shown in Options > About, for example 0.8.3.
     validations:
       required: true
   - type: textarea
@@ -25,7 +25,7 @@ body:
     id: report
     attributes:
       label: Bug report from the game
-      description: Type /rp bug in game, press Copy bug report, then Ctrl+C and paste it here. It holds RP Chronicler's own errors and checks, never your chat.
+      description: Type /ink bug in game, press Copy bug report, then Ctrl+C and paste it here. It holds Ink & Ember's own errors and checks, never your chat.
       render: text
   - type: textarea
     id: extra

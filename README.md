@@ -1,26 +1,26 @@
-# RP Chronicler: feedback
+# Ink & Ember: feedback
 
-This is the place to report bugs and suggest ideas for **RP Chronicler**, a roleplay addon for WoW: Forever (beta).
+This is the place to report bugs and suggest ideas for **Ink & Ember** (Ink and Ember), an addon for WoW: Forever (beta).
 
-RP Chronicler gives your own AI the context of your WoW roleplay: copy the live scene to get in-character replies, or record an adventure and get it back as a story you read in game.
+Ink & Ember remembers your adventures the way you lived them: who was there, what was said, why the wipe happened. It tells them back as illustrated books, with your party's figures and chapter emblems, that you read by the fire at home and share with the friends who were there.
 
-- Download: [RP Chronicler on CurseForge](https://www.curseforge.com/wow/addons/rpchronicler)
+- Download: [Ink & Ember on CurseForge](https://www.curseforge.com/wow/addons/rpchronicler)
 - This repository holds no addon code. It is for issues and discussions, plus the pictures shown on the CurseForge page (`images/`).
 
 ## Report a bug
 
 1. Open **[New issue](../../issues/new/choose)** and pick **Bug report**.
 2. Fill in:
-   - your **RP Chronicler version** (Options > About),
+   - your **Ink & Ember version** (Options > About),
    - **what you did** and **what happened** instead of what you expected,
-   - the **bug report** from the game, if you can: type `/rp bug`, press **Copy bug report**, then Ctrl+C and paste it into the issue. It holds RP Chronicler's own errors and checks, never your chat.
+   - the **bug report** from the game, if you can: type `/ink bug`, press **Copy bug report**, then Ctrl+C and paste it into the issue. It holds Ink & Ember's own errors and checks, never your chat.
 3. A screenshot helps a lot when something looks wrong.
 
 Please search the open issues first, in case someone already reported it.
 
 ## Suggest an idea
 
-Open **[New issue](../../issues/new/choose)** and pick **Suggestion**, or start a conversation in **[Discussions](../../discussions)**. Say what you want to do in your roleplay or your stories, and what gets in the way today.
+Open **[New issue](../../issues/new/choose)** and pick **Suggestion**, or start a conversation in **[Discussions](../../discussions)**. Say what you want to remember from your adventures or see in your books, and what gets in the way today.
 
 ## Privacy
 

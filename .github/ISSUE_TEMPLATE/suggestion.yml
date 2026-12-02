@@ -1,16 +1,16 @@
 name: Suggestion
-description: An idea that would help your roleplay or your stories.
+description: An idea that would make your adventures or your books better.
 labels: ["suggestion"]
 body:
   - type: textarea
     id: idea
     attributes:
       label: Your idea
-      description: What you would like RP Chronicler to do.
+      description: What you would like Ink & Ember to do.
     validations:
       required: true
   - type: textarea
     id: why
     attributes:
       label: Why it helps
-      description: What you want to do in your roleplay or stories, and what gets in the way today.
+      description: What you want to remember or see in your books, and what gets in the way today.
