@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Questions and chat
-    url: https://github.com/azaxyno/InkAndEmber-feedback/discussions
-    about: Ask how something works or talk about ideas before filing them.
+  - name: Retold has moved
+    url: https://github.com/azaxyno/Retold/issues/new/choose
+    about: Bug reports and ideas now go to the Retold repository.
